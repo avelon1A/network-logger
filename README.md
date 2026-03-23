@@ -24,7 +24,7 @@ network-logger = { module = "io.github.avelon1a:network-logger", version.ref = "
 ### Build File (build.gradle.kts)
 ```kotlin
 dependencies {
-    implementation(libs.network-logger)
+    implementation(libs.network.logger)
 }
 ```
 
@@ -70,7 +70,7 @@ wsLogger.logMessageSent(url, text)
 
 ## ✨ Features
 
-- **🔔 Chucker-style Access**: Persistent notification with a live request counter for instant access from any screen.
+- **🔔  Access**: Persistent notification with a live request counter for instant access from any screen.
 - **📊 Advanced Metrics**: Dedicated dashboard with success rate, latency trends (line chart), and traffic density (bar chart).
 - **🎨 Premium UI**: Modern Indigo/Teal aesthetic with dark mode support and glassmorphism elements.
 - **🔍 Deep Inspection**: View full request/response headers and bodies with status-colored badges.
