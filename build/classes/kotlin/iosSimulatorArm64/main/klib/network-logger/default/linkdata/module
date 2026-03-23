@@ -1,0 +1,2 @@
+
+<MyAnimeList:network-logger>:com.network.logger:com.network.logger.data:com.network.logger.interceptor:com.network.logger.storage:com.network.logger.ui: com.network.logger.ui.components:com.network.logger.ui.screens:com.network.logger.util:.myanimelist.network_logger.generated.resources

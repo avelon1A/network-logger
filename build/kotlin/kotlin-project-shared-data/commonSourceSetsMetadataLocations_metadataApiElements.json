@@ -1,0 +1,8 @@
+{
+  "locationBySourceSetName": {
+    "appleMain": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/classes/kotlin/metadata/appleMain/klib/network-logger_appleMain",
+    "commonMain": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/classes/kotlin/metadata/commonMain",
+    "iosMain": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/classes/kotlin/metadata/iosMain/klib/network-logger_iosMain",
+    "nativeMain": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/classes/kotlin/metadata/nativeMain/klib/network-logger_nativeMain"
+  }
+}

@@ -1,0 +1,47 @@
+[
+  {
+    "moduleId": "module io.ktor:ktor-client-darwin:3.3.0",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/iosMain/io.ktor-ktor-client-darwin-3.3.0-darwinMain-FXXAaA.klib",
+    "sourceSetName": "darwinMain"
+  },
+  {
+    "moduleId": "module io.ktor:ktor-network-tls:3.3.0",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/iosMain/io.ktor-ktor-network-tls-3.3.0-nonJvmMain-d0Slvw.klib",
+    "sourceSetName": "nonJvmMain"
+  },
+  {
+    "moduleId": "module io.ktor:ktor-network-tls:3.3.0",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/iosMain/io.ktor-ktor-network-tls-3.3.0-commonMain-d0Slvw.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": "module io.ktor:ktor-network:3.3.0",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/iosMain/io.ktor-ktor-network-3.3.0-iosMain-ZSh-KA.klib",
+    "sourceSetName": "iosMain"
+  },
+  {
+    "moduleId": "module io.ktor:ktor-network:3.3.0",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/iosMain/io.ktor-ktor-network-3.3.0-darwinMain-ZSh-KA.klib",
+    "sourceSetName": "darwinMain"
+  },
+  {
+    "moduleId": "module io.ktor:ktor-network:3.3.0",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/iosMain/io.ktor-ktor-network-3.3.0-nixMain-ZlPV5g.klib",
+    "sourceSetName": "nixMain"
+  },
+  {
+    "moduleId": "module io.ktor:ktor-network:3.3.0",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/iosMain/io.ktor-ktor-network-3.3.0-posixMain-ZlPV5g.klib",
+    "sourceSetName": "posixMain"
+  },
+  {
+    "moduleId": "module io.ktor:ktor-network:3.3.0",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/iosMain/io.ktor-ktor-network-3.3.0-nonJvmMain-ZlPV5g.klib",
+    "sourceSetName": "nonJvmMain"
+  },
+  {
+    "moduleId": "module io.ktor:ktor-network:3.3.0",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/iosMain/io.ktor-ktor-network-3.3.0-commonMain-ZlPV5g.klib",
+    "sourceSetName": "commonMain"
+  }
+]

@@ -1,0 +1,562 @@
+[
+  {
+    "moduleId": "module io.ktor:ktor-client-core:3.3.0",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/io.ktor-ktor-client-core-3.3.0-posixMain-3KfUww.klib",
+    "sourceSetName": "posixMain"
+  },
+  {
+    "moduleId": "module io.ktor:ktor-client-core:3.3.0",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/io.ktor-ktor-client-core-3.3.0-nonJvmMain-3KfUww.klib",
+    "sourceSetName": "nonJvmMain"
+  },
+  {
+    "moduleId": "module io.ktor:ktor-client-content-negotiation:3.3.0",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/io.ktor-ktor-client-content-negotiation-3.3.0-posixMain-ra4_bQ.klib",
+    "sourceSetName": "posixMain"
+  },
+  {
+    "moduleId": "module io.ktor:ktor-serialization-kotlinx-json:3.3.0",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/io.ktor-ktor-serialization-kotlinx-json-3.3.0-posixMain-4wMjLg.klib",
+    "sourceSetName": "posixMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.compose.foundation:foundation:1.9.0",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/org.jetbrains.compose.foundation-foundation-1.9.0-uikitMain-UInw-w.klib",
+    "sourceSetName": "uikitMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.compose.foundation:foundation:1.9.0",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/org.jetbrains.compose.foundation-foundation-1.9.0-darwinMain-UInw-w.klib",
+    "sourceSetName": "darwinMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.compose.foundation:foundation:1.9.0",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/org.jetbrains.compose.foundation-foundation-1.9.0-nativeMain-UInw-w.klib",
+    "sourceSetName": "nativeMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.compose.foundation:foundation:1.9.0",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/org.jetbrains.compose.foundation-foundation-1.9.0-nonJvmMain-HV_jSA.klib",
+    "sourceSetName": "nonJvmMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.compose.foundation:foundation:1.9.0",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/org.jetbrains.compose.foundation-foundation-1.9.0-skikoMain-HV_jSA.klib",
+    "sourceSetName": "skikoMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.compose.material:material:1.9.0",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/org.jetbrains.compose.material-material-1.9.0-nativeMain-WB7ILw.klib",
+    "sourceSetName": "nativeMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.compose.material:material:1.9.0",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/org.jetbrains.compose.material-material-1.9.0-nonJvmMain-YPdNWw.klib",
+    "sourceSetName": "nonJvmMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.compose.material:material:1.9.0",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/org.jetbrains.compose.material-material-1.9.0-skikoMain-YPdNWw.klib",
+    "sourceSetName": "skikoMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.compose.material3:material3:1.8.2",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/org.jetbrains.compose.material3-material3-1.8.2-darwinMain-CDhqMA.klib",
+    "sourceSetName": "darwinMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.compose.material3:material3:1.8.2",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/org.jetbrains.compose.material3-material3-1.8.2-nativeMain-CDhqMA.klib",
+    "sourceSetName": "nativeMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.compose.material3:material3:1.8.2",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/org.jetbrains.compose.material3-material3-1.8.2-jsNativeMain-7XrLwg.klib",
+    "sourceSetName": "jsNativeMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.compose.material3:material3:1.8.2",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/org.jetbrains.compose.material3-material3-1.8.2-skikoMain-7XrLwg.klib",
+    "sourceSetName": "skikoMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.compose.material3:material3:1.8.2",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/org.jetbrains.compose.material3-material3-1.8.2-nonJvmMain-7XrLwg.klib",
+    "sourceSetName": "nonJvmMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.compose.components:components-resources:1.9.0",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/org.jetbrains.compose.components-components-resources-1.9.0-iosMain-AIWK1A.klib",
+    "sourceSetName": "iosMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.compose.components:components-resources:1.9.0",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/org.jetbrains.compose.components-components-resources-1.9.0-nativeMain-AIWK1A.klib",
+    "sourceSetName": "nativeMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.compose.components:components-resources:1.9.0",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/org.jetbrains.compose.components-components-resources-1.9.0-skikoMain-Iq3oUw.klib",
+    "sourceSetName": "skikoMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.compose.components:components-ui-tooling-preview:1.9.0",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/org.jetbrains.compose.components-components-ui-tooling-preview-1.9.0-nonAndroidMain-YpxcCA.klib",
+    "sourceSetName": "nonAndroidMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.androidx.navigation:navigation-compose:2.9.0",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/org.jetbrains.androidx.navigation-navigation-compose-2.9.0-uikitMain-lGrDDA.klib",
+    "sourceSetName": "uikitMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.androidx.navigation:navigation-compose:2.9.0",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/org.jetbrains.androidx.navigation-navigation-compose-2.9.0-nativeMain-lGrDDA.klib",
+    "sourceSetName": "nativeMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.androidx.navigation:navigation-compose:2.9.0",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/org.jetbrains.androidx.navigation-navigation-compose-2.9.0-nonAndroidMain-s9eBGQ.klib",
+    "sourceSetName": "nonAndroidMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.kotlinx:kotlinx-coroutines-core:1.10.2",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/org.jetbrains.kotlinx-kotlinx-coroutines-core-1.10.2-nativeDarwinMain--jzUgA.klib",
+    "sourceSetName": "nativeDarwinMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.kotlinx:kotlinx-coroutines-core:1.10.2",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/org.jetbrains.kotlinx-kotlinx-coroutines-core-1.10.2-nativeMain-wJOvIw.klib",
+    "sourceSetName": "nativeMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.kotlinx:kotlinx-serialization-json:1.9.0",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/org.jetbrains.kotlinx-kotlinx-serialization-json-1.9.0-nativeMain-_ulzXg.klib",
+    "sourceSetName": "nativeMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.kotlinx:kotlinx-datetime:0.6.0",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/org.jetbrains.kotlinx-kotlinx-datetime-0.6.0-darwinMain-O4UcJA.klib",
+    "sourceSetName": "darwinMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.kotlinx:kotlinx-datetime:0.6.0",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/org.jetbrains.kotlinx-kotlinx-datetime-0.6.0-tzdbOnFilesystemMain-v1Leig.klib",
+    "sourceSetName": "tzdbOnFilesystemMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.kotlinx:kotlinx-datetime:0.6.0",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/org.jetbrains.kotlinx-kotlinx-datetime-0.6.0-tzfileMain-v1Leig.klib",
+    "sourceSetName": "tzfileMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.kotlinx:kotlinx-datetime:0.6.0",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/org.jetbrains.kotlinx-kotlinx-datetime-0.6.0-nativeMain-v1Leig.klib",
+    "sourceSetName": "nativeMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.androidx.lifecycle:lifecycle-viewmodel-compose:2.9.4",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/org.jetbrains.androidx.lifecycle-lifecycle-viewmodel-compose-2.9.4-nativeMain-OmkHFA.klib",
+    "sourceSetName": "nativeMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.androidx.lifecycle:lifecycle-viewmodel-compose:2.9.4",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/org.jetbrains.androidx.lifecycle-lifecycle-viewmodel-compose-2.9.4-nonAndroidMain-dmNbXw.klib",
+    "sourceSetName": "nonAndroidMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.androidx.lifecycle:lifecycle-runtime-compose:2.9.4",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/org.jetbrains.androidx.lifecycle-lifecycle-runtime-compose-2.9.4-nonAndroidMain-YHiHbg.klib",
+    "sourceSetName": "nonAndroidMain"
+  },
+  {
+    "moduleId": "module io.insert-koin:koin-core:4.1.1",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/io.insert-koin-koin-core-4.1.1-nativeMain-hXs0VA.klib",
+    "sourceSetName": "nativeMain"
+  },
+  {
+    "moduleId": "module io.insert-koin:koin-compose:4.1.1",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/io.insert-koin-koin-compose-4.1.1-nativeMain-Txoobw.klib",
+    "sourceSetName": "nativeMain"
+  },
+  {
+    "moduleId": "module io.ktor:ktor-http:3.3.0",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/io.ktor-ktor-http-3.3.0-posixMain-SeWOIg.klib",
+    "sourceSetName": "posixMain"
+  },
+  {
+    "moduleId": "module io.ktor:ktor-http-cio:3.3.0",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/io.ktor-ktor-http-cio-3.3.0-posixMain-v5hopg.klib",
+    "sourceSetName": "posixMain"
+  },
+  {
+    "moduleId": "module io.ktor:ktor-serialization-kotlinx:3.3.0",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/io.ktor-ktor-serialization-kotlinx-3.3.0-posixMain-dX4rng.klib",
+    "sourceSetName": "posixMain"
+  },
+  {
+    "moduleId": "module androidx.compose.runtime:runtime:1.9.0",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/androidx.compose.runtime-runtime-1.9.0-darwinMain-DrDsag.klib",
+    "sourceSetName": "darwinMain"
+  },
+  {
+    "moduleId": "module androidx.compose.runtime:runtime:1.9.0",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/androidx.compose.runtime-runtime-1.9.0-unixMain-_TGNUg.klib",
+    "sourceSetName": "unixMain"
+  },
+  {
+    "moduleId": "module androidx.compose.runtime:runtime:1.9.0",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/androidx.compose.runtime-runtime-1.9.0-nativeMain-_TGNUg.klib",
+    "sourceSetName": "nativeMain"
+  },
+  {
+    "moduleId": "module androidx.compose.runtime:runtime:1.9.0",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/androidx.compose.runtime-runtime-1.9.0-nonJvmMain-_TGNUg.klib",
+    "sourceSetName": "nonJvmMain"
+  },
+  {
+    "moduleId": "module androidx.compose.runtime:runtime:1.9.0",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/androidx.compose.runtime-runtime-1.9.0-nonAndroidMain-_TGNUg.klib",
+    "sourceSetName": "nonAndroidMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.compose.animation:animation:1.9.0",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/org.jetbrains.compose.animation-animation-1.9.0-nonJvmMain-pxVCVw.klib",
+    "sourceSetName": "nonJvmMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.compose.animation:animation:1.9.0",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/org.jetbrains.compose.animation-animation-1.9.0-nonAndroidMain-pxVCVw.klib",
+    "sourceSetName": "nonAndroidMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.compose.foundation:foundation-layout:1.9.0",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/org.jetbrains.compose.foundation-foundation-layout-1.9.0-uikitMain-4bQtIw.klib",
+    "sourceSetName": "uikitMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.compose.foundation:foundation-layout:1.9.0",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/org.jetbrains.compose.foundation-foundation-layout-1.9.0-skikoMain-XlpP7A.klib",
+    "sourceSetName": "skikoMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.compose.foundation:foundation-layout:1.9.0",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/org.jetbrains.compose.foundation-foundation-layout-1.9.0-nonJvmMain-XlpP7A.klib",
+    "sourceSetName": "nonJvmMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.compose.ui:ui:1.9.0",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/org.jetbrains.compose.ui-ui-1.9.0-uikitMain-kXc6HA.klib",
+    "sourceSetName": "uikitMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.compose.ui:ui:1.9.0",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/org.jetbrains.compose.ui-ui-1.9.0-nativeMain-kXc6HA.klib",
+    "sourceSetName": "nativeMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.compose.ui:ui:1.9.0",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/org.jetbrains.compose.ui-ui-1.9.0-nonJvmMain-JLDhMw.klib",
+    "sourceSetName": "nonJvmMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.compose.ui:ui:1.9.0",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/org.jetbrains.compose.ui-ui-1.9.0-skikoMain-JLDhMw.klib",
+    "sourceSetName": "skikoMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.compose.ui:ui-text:1.9.0",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/org.jetbrains.compose.ui-ui-text-1.9.0-uikitMain-d7Ga_Q.klib",
+    "sourceSetName": "uikitMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.compose.ui:ui-text:1.9.0",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/org.jetbrains.compose.ui-ui-text-1.9.0-darwinMain-d7Ga_Q.klib",
+    "sourceSetName": "darwinMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.compose.ui:ui-text:1.9.0",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/org.jetbrains.compose.ui-ui-text-1.9.0-nativeMain-d7Ga_Q.klib",
+    "sourceSetName": "nativeMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.compose.ui:ui-text:1.9.0",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/org.jetbrains.compose.ui-ui-text-1.9.0-nonJvmMain-4A-oeA.klib",
+    "sourceSetName": "nonJvmMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.compose.ui:ui-text:1.9.0",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/org.jetbrains.compose.ui-ui-text-1.9.0-skikoMain-4A-oeA.klib",
+    "sourceSetName": "skikoMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.compose.ui:ui-uikit:1.9.0",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/org.jetbrains.compose.ui-ui-uikit-1.9.0-uikitMain-c6AlBg.klib",
+    "sourceSetName": "uikitMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.compose.ui:ui-util:1.9.0",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/org.jetbrains.compose.ui-ui-util-1.9.0-uikitMain-8o-sbQ.klib",
+    "sourceSetName": "uikitMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.compose.ui:ui-util:1.9.0",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/org.jetbrains.compose.ui-ui-util-1.9.0-nonJvmMain-JpFb9A.klib",
+    "sourceSetName": "nonJvmMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.skiko:skiko:0.9.22.2",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/org.jetbrains.skiko-skiko-0.9.22.2-iosMain-SvRtdQ.klib",
+    "sourceSetName": "iosMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.skiko:skiko:0.9.22.2",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/org.jetbrains.skiko-skiko-0.9.22.2-uikitMain-SvRtdQ.klib",
+    "sourceSetName": "uikitMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.skiko:skiko:0.9.22.2",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/org.jetbrains.skiko-skiko-0.9.22.2-darwinMain-SvRtdQ.klib",
+    "sourceSetName": "darwinMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.skiko:skiko:0.9.22.2",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/org.jetbrains.skiko-skiko-0.9.22.2-nativeMain-TAlWDg.klib",
+    "sourceSetName": "nativeMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.skiko:skiko:0.9.22.2",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/org.jetbrains.skiko-skiko-0.9.22.2-nativeJsMain-TAlWDg.klib",
+    "sourceSetName": "nativeJsMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.skiko:skiko:0.9.22.2",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/org.jetbrains.skiko-skiko-0.9.22.2-commonMain-TAlWDg.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.compose.animation:animation-core:1.9.0",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/org.jetbrains.compose.animation-animation-core-1.9.0-nonJvmMain-sWiOAA.klib",
+    "sourceSetName": "nonJvmMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.compose.material:material-ripple:1.9.0",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/org.jetbrains.compose.material-material-ripple-1.9.0-nonAndroidMain-tnX3iQ.klib",
+    "sourceSetName": "nonAndroidMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.compose.ui:ui-graphics:1.9.0",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/org.jetbrains.compose.ui-ui-graphics-1.9.0-nativeMain-ynz_kg.klib",
+    "sourceSetName": "nativeMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.compose.ui:ui-graphics:1.9.0",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/org.jetbrains.compose.ui-ui-graphics-1.9.0-skikoExcludingWebMain-qCvSwA.klib",
+    "sourceSetName": "skikoExcludingWebMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.compose.ui:ui-graphics:1.9.0",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/org.jetbrains.compose.ui-ui-graphics-1.9.0-nonJvmMain-qCvSwA.klib",
+    "sourceSetName": "nonJvmMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.compose.ui:ui-graphics:1.9.0",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/org.jetbrains.compose.ui-ui-graphics-1.9.0-skikoMain-qCvSwA.klib",
+    "sourceSetName": "skikoMain"
+  },
+  {
+    "moduleId": "module androidx.annotation:annotation:1.9.1",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/androidx.annotation-annotation-1.9.1-nonJvmMain-WmoUwA.klib",
+    "sourceSetName": "nonJvmMain"
+  },
+  {
+    "moduleId": "module androidx.collection:collection:1.5.0",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/androidx.collection-collection-1.5.0-darwinMain-1oCDtg.klib",
+    "sourceSetName": "darwinMain"
+  },
+  {
+    "moduleId": "module androidx.collection:collection:1.5.0",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/androidx.collection-collection-1.5.0-unixMain-j7f1lg.klib",
+    "sourceSetName": "unixMain"
+  },
+  {
+    "moduleId": "module androidx.collection:collection:1.5.0",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/androidx.collection-collection-1.5.0-nativeMain-j7f1lg.klib",
+    "sourceSetName": "nativeMain"
+  },
+  {
+    "moduleId": "module androidx.collection:collection:1.5.0",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/androidx.collection-collection-1.5.0-nonJvmMain-j7f1lg.klib",
+    "sourceSetName": "nonJvmMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.androidx.navigation:navigation-common:2.9.0",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/org.jetbrains.androidx.navigation-navigation-common-2.9.0-darwinMain-1fM2iQ.klib",
+    "sourceSetName": "darwinMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.androidx.navigation:navigation-common:2.9.0",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/org.jetbrains.androidx.navigation-navigation-common-2.9.0-nativeMain-YDe7Ng.klib",
+    "sourceSetName": "nativeMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.androidx.navigation:navigation-common:2.9.0",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/org.jetbrains.androidx.navigation-navigation-common-2.9.0-nonAndroidMain-YDe7Ng.klib",
+    "sourceSetName": "nonAndroidMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.androidx.navigation:navigation-runtime:2.9.0",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/org.jetbrains.androidx.navigation-navigation-runtime-2.9.0-nativeMain-hlAz8Q.klib",
+    "sourceSetName": "nativeMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.androidx.navigation:navigation-runtime:2.9.0",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/org.jetbrains.androidx.navigation-navigation-runtime-2.9.0-nonJvmMain-hlAz8Q.klib",
+    "sourceSetName": "nonJvmMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.androidx.navigation:navigation-runtime:2.9.0",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/org.jetbrains.androidx.navigation-navigation-runtime-2.9.0-nonAndroidMain-hlAz8Q.klib",
+    "sourceSetName": "nonAndroidMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.androidx.savedstate:savedstate-compose:1.3.4",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/org.jetbrains.androidx.savedstate-savedstate-compose-1.3.4-nonAndroidMain-JasBlA.klib",
+    "sourceSetName": "nonAndroidMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.kotlinx:kotlinx-serialization-core:1.9.0",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/org.jetbrains.kotlinx-kotlinx-serialization-core-1.9.0-nativeMain-DVGtaQ.klib",
+    "sourceSetName": "nativeMain"
+  },
+  {
+    "moduleId": "module androidx.lifecycle:lifecycle-viewmodel:2.9.2",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/androidx.lifecycle-lifecycle-viewmodel-2.9.2-darwinMain-eMK4cw.klib",
+    "sourceSetName": "darwinMain"
+  },
+  {
+    "moduleId": "module androidx.lifecycle:lifecycle-viewmodel:2.9.2",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/androidx.lifecycle-lifecycle-viewmodel-2.9.2-unixMain-YZugNA.klib",
+    "sourceSetName": "unixMain"
+  },
+  {
+    "moduleId": "module androidx.lifecycle:lifecycle-viewmodel:2.9.2",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/androidx.lifecycle-lifecycle-viewmodel-2.9.2-nativeMain-YZugNA.klib",
+    "sourceSetName": "nativeMain"
+  },
+  {
+    "moduleId": "module androidx.lifecycle:lifecycle-viewmodel:2.9.2",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/androidx.lifecycle-lifecycle-viewmodel-2.9.2-nonJvmMain-YZugNA.klib",
+    "sourceSetName": "nonJvmMain"
+  },
+  {
+    "moduleId": "module io.ktor:ktor-utils:3.3.0",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/io.ktor-ktor-utils-3.3.0-darwinMain-r8Jmuw.klib",
+    "sourceSetName": "darwinMain"
+  },
+  {
+    "moduleId": "module io.ktor:ktor-utils:3.3.0",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/io.ktor-ktor-utils-3.3.0-nixMain-Y6k6Pw.klib",
+    "sourceSetName": "nixMain"
+  },
+  {
+    "moduleId": "module io.ktor:ktor-utils:3.3.0",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/io.ktor-ktor-utils-3.3.0-posixMain-Y6k6Pw.klib",
+    "sourceSetName": "posixMain"
+  },
+  {
+    "moduleId": "module io.ktor:ktor-io:3.3.0",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/io.ktor-ktor-io-3.3.0-darwinMain-apwdUw.klib",
+    "sourceSetName": "darwinMain"
+  },
+  {
+    "moduleId": "module io.ktor:ktor-io:3.3.0",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/io.ktor-ktor-io-3.3.0-posixMain-xr2PqQ.klib",
+    "sourceSetName": "posixMain"
+  },
+  {
+    "moduleId": "module io.ktor:ktor-websockets:3.3.0",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/io.ktor-ktor-websockets-3.3.0-posixMain-SilUiQ.klib",
+    "sourceSetName": "posixMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.kotlinx:kotlinx-io-core:0.8.0",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/org.jetbrains.kotlinx-kotlinx-io-core-0.8.0-appleMain-O_WPsw.klib",
+    "sourceSetName": "appleMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.kotlinx:kotlinx-io-core:0.8.0",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/org.jetbrains.kotlinx-kotlinx-io-core-0.8.0-nativeNonAndroidMain-xiPa1w.klib",
+    "sourceSetName": "nativeNonAndroidMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.kotlinx:kotlinx-io-core:0.8.0",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/org.jetbrains.kotlinx-kotlinx-io-core-0.8.0-nativeMain-xiPa1w.klib",
+    "sourceSetName": "nativeMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.compose.ui:ui-unit:1.9.0",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/org.jetbrains.compose.ui-ui-unit-1.9.0-nonJvmMain-6xgUig.klib",
+    "sourceSetName": "nonJvmMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.compose.ui:ui-unit:1.9.0",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/org.jetbrains.compose.ui-ui-unit-1.9.0-nonAndroidMain-6xgUig.klib",
+    "sourceSetName": "nonAndroidMain"
+  },
+  {
+    "moduleId": "module androidx.lifecycle:lifecycle-common:2.9.2",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/androidx.lifecycle-lifecycle-common-2.9.2-nonJvmMain-2l5nFA.klib",
+    "sourceSetName": "nonJvmMain"
+  },
+  {
+    "moduleId": "module androidx.lifecycle:lifecycle-viewmodel-savedstate:2.9.2",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/androidx.lifecycle-lifecycle-viewmodel-savedstate-2.9.2-nativeMain-KTe1Gw.klib",
+    "sourceSetName": "nativeMain"
+  },
+  {
+    "moduleId": "module androidx.lifecycle:lifecycle-viewmodel-savedstate:2.9.2",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/androidx.lifecycle-lifecycle-viewmodel-savedstate-2.9.2-nonAndroidMain-KTe1Gw.klib",
+    "sourceSetName": "nonAndroidMain"
+  },
+  {
+    "moduleId": "module androidx.savedstate:savedstate:1.3.1",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/androidx.savedstate-savedstate-1.3.1-darwinMain-lUxrqA.klib",
+    "sourceSetName": "darwinMain"
+  },
+  {
+    "moduleId": "module androidx.savedstate:savedstate:1.3.1",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/androidx.savedstate-savedstate-1.3.1-unixMain-NwmUsg.klib",
+    "sourceSetName": "unixMain"
+  },
+  {
+    "moduleId": "module androidx.savedstate:savedstate:1.3.1",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/androidx.savedstate-savedstate-1.3.1-nativeMain-NwmUsg.klib",
+    "sourceSetName": "nativeMain"
+  },
+  {
+    "moduleId": "module androidx.savedstate:savedstate:1.3.1",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/androidx.savedstate-savedstate-1.3.1-nonAndroidMain-NwmUsg.klib",
+    "sourceSetName": "nonAndroidMain"
+  },
+  {
+    "moduleId": "module androidx.lifecycle:lifecycle-runtime:2.9.2",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/androidx.lifecycle-lifecycle-runtime-2.9.2-nativeMain-IrcNlw.klib",
+    "sourceSetName": "nativeMain"
+  },
+  {
+    "moduleId": "module androidx.lifecycle:lifecycle-runtime:2.9.2",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/androidx.lifecycle-lifecycle-runtime-2.9.2-nonJvmMain-IrcNlw.klib",
+    "sourceSetName": "nonJvmMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.kotlinx:kotlinx-io-bytestring:0.8.0",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/org.jetbrains.kotlinx-kotlinx-io-bytestring-0.8.0-appleMain-KeI2ow.klib",
+    "sourceSetName": "appleMain"
+  },
+  {
+    "moduleId": "module org.jetbrains.kotlinx:kotlinx-io-bytestring:0.8.0",
+    "file": "/Users/amantoppo/Downloads/MyAnimeList/network-logger/build/kotlinTransformedMetadataLibraries/nativeMain/org.jetbrains.kotlinx-kotlinx-io-bytestring-0.8.0-nativeMain-VZ6v5A.klib",
+    "sourceSetName": "nativeMain"
+  }
+]

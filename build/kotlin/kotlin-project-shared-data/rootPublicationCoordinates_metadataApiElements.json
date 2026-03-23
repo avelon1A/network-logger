@@ -1,0 +1,8 @@
+{
+  "buildPath": ":",
+  "projectPath": ":network-logger",
+  "moduleId": {
+    "groupId": "io.github.avelon1a",
+    "moduleId": "network-logger"
+  }
+}

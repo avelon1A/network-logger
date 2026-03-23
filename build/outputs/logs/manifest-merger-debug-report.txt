@@ -1,0 +1,28 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /Users/amantoppo/Downloads/MyAnimeList/network-logger/src/androidMain/AndroidManifest.xml:2:1-12:12
+INJECTED from /Users/amantoppo/Downloads/MyAnimeList/network-logger/src/androidMain/AndroidManifest.xml:2:1-12:12
+	package
+		INJECTED from /Users/amantoppo/Downloads/MyAnimeList/network-logger/src/androidMain/AndroidManifest.xml
+	xmlns:android
+		ADDED from /Users/amantoppo/Downloads/MyAnimeList/network-logger/src/androidMain/AndroidManifest.xml:2:11-69
+application
+ADDED from /Users/amantoppo/Downloads/MyAnimeList/network-logger/src/androidMain/AndroidManifest.xml:4:5-10:19
+activity#com.network.logger.ui.NetworkLoggerActivity
+ADDED from /Users/amantoppo/Downloads/MyAnimeList/network-logger/src/androidMain/AndroidManifest.xml:5:9-9:40
+	android:exported
+		ADDED from /Users/amantoppo/Downloads/MyAnimeList/network-logger/src/androidMain/AndroidManifest.xml:9:13-37
+	android:configChanges
+		ADDED from /Users/amantoppo/Downloads/MyAnimeList/network-logger/src/androidMain/AndroidManifest.xml:8:13-87
+	android:theme
+		ADDED from /Users/amantoppo/Downloads/MyAnimeList/network-logger/src/androidMain/AndroidManifest.xml:7:13-63
+	android:name
+		ADDED from /Users/amantoppo/Downloads/MyAnimeList/network-logger/src/androidMain/AndroidManifest.xml:6:13-53
+uses-sdk
+INJECTED from /Users/amantoppo/Downloads/MyAnimeList/network-logger/src/androidMain/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /Users/amantoppo/Downloads/MyAnimeList/network-logger/src/androidMain/AndroidManifest.xml
+INJECTED from /Users/amantoppo/Downloads/MyAnimeList/network-logger/src/androidMain/AndroidManifest.xml
+	android:targetSdkVersion
+		INJECTED from /Users/amantoppo/Downloads/MyAnimeList/network-logger/src/androidMain/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /Users/amantoppo/Downloads/MyAnimeList/network-logger/src/androidMain/AndroidManifest.xml
